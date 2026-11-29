@@ -1,11 +1,11 @@
 {
-  "fileName": "customers_27-Nov-2026-10-59-AM.csv",
-  "fileModified": "2026-11-27T10:59:00+05:30",
-  "uploadedAt": "2026-11-27T11:00:24+05:30",
+  "fileName": "customers_29-Nov-2026-01-19-PM.csv",
+  "fileModified": "2026-11-29T13:19:00+05:30",
+  "uploadedAt": "2026-11-29T13:20:25+05:30",
   "uploadedBy": "dataanalystskynet",
-  "totalRecords": 2005,
-  "eligible": 100,
-  "excluded": 1905,
+  "totalRecords": 2015,
+  "eligible": 99,
+  "excluded": 1916,
   "status": "Success",
   "autoUpdated": true
 }
